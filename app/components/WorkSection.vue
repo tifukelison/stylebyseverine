@@ -35,7 +35,7 @@ const intro = ref<HTMLElement | null>(null)
 const slotEls = ref<HTMLElement[]>([])
 const headerHidden = useHeaderHidden()
 
-const LOOKBOOK = '/images/lookbook/web' // web-sized copies of /images/lookbook (originals kept)
+const LOOKBOOK = asset('/images/lookbook/web') // web-sized copies of /images/lookbook (originals kept)
 
 // One photo per woman (no repeated person or outfit), event dressing first.
 // Fixed, irregular tilts (deterministic so server and client render the same).

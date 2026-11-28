@@ -12,4 +12,4 @@ export const COLLECTIONS: Collection[] = [
   { slug: 'milestones', photos: [1] },
 ]
 
-export const photoSrc = (n: number) => `/images/lookbook/web/${n}.webp`
+export const photoSrc = (n: number) => asset(`/images/lookbook/web/${n}.webp`)

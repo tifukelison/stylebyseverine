@@ -4,7 +4,7 @@ const { el, enhanced, visible } = useReveal()
 
 const { t } = useI18n()
 const looks = computed(() =>
-  [1, 5, 7].map((n) => ({ src: `/images/lookbooks/web/model_${n}.webp`, alt: t(`homeLookbook.alt${n}`) })),
+  [1, 5, 7].map((n) => ({ src: asset(`/images/lookbooks/web/model_${n}.webp`), alt: t(`homeLookbook.alt${n}`) })),
 )
 
 /* Phones: the row is a swipeable strip; start on the middle (lead) look. */

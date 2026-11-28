@@ -937,7 +937,7 @@ onBeforeUnmount(() => {
       <div ref="scene" class="hero__scene" :style="sceneStyle">
         <img
           class="hero__bg"
-          src="/images/bg_chair.webp"
+          :src="asset('/images/bg_chair.webp')"
           fetchpriority="high"
           :width="SCENE_W"
           :height="SCENE_H"
@@ -967,7 +967,7 @@ onBeforeUnmount(() => {
           ref="founder"
           class="hero__founder"
           :style="founderStyle"
-          src="/images/Close_up_founder.webp"
+          :src="asset('/images/Close_up_founder.webp')"
           fetchpriority="high"
           :width="FOUNDER_W"
           :height="FOUNDER_H"
@@ -981,7 +981,7 @@ onBeforeUnmount(() => {
         <video
           ref="video"
           class="hero__media"
-          src="/videos/adtest.mp4"
+          :src="asset('/videos/adtest.mp4')"
           muted
           autoplay
           loop

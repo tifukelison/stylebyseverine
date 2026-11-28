@@ -1,8 +1,7 @@
 /* Brand fonts (files in /public/fonts). */
 @font-face {
   font-family: 'Regalia Monarch';
-  /* the file name contains a non-breaking space (U+00A0), hence %C2%A0 */
-  src: url('/fonts/Regalia%C2%A0Monarch.otf') format('opentype');
+  src: url('/fonts/Regalia-Monarch.otf') format('opentype');
   font-display: swap;
 }
 @font-face {

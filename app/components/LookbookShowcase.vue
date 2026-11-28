@@ -61,7 +61,7 @@ type Look = {
   gallery: Thumb[]
 }
 
-const DIR = '/images/lookbooks/web'
+const DIR = asset('/images/lookbooks/web')
 const { t } = useI18n()
 type LookOpts = { hasModel?: boolean }
 

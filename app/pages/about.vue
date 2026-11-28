@@ -14,7 +14,7 @@ const approach = useReveal()
       :class="{ 'is-enhanced': intro.enhanced.value, 'is-in': intro.visible.value }"
     >
       <figure class="about__photo reveal" style="--d: 0s">
-        <img src="/images/lookbook/web/3.webp" :alt="t('about.photoAlt')" width="1280" height="1600" />
+        <img :src="asset('/images/lookbook/web/3.webp')" :alt="t('about.photoAlt')" width="1280" height="1600" />
       </figure>
       <div class="about__copy">
         <p class="about__eyebrow reveal" style="--d: 0.1s">{{ t('about.eyebrow') }}</p>
