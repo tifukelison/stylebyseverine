@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "home": {
+      "title": "Style by Severine · Robes tapis rouge au Cameroun",
+      "description": "Robes tapis rouge au Cameroun, créées à Bamenda et livrées partout au pays. Robes perlées sur mesure pour mariages, galas et anniversaires."
+    },
+    "about": {
+      "title": "Découvrez Severine · Style by Severine",
+      "description": "Découvrez Severine, la créatrice basée à Bamenda derrière Style by Severine : des robes de soirée perlées et sur mesure pour les femmes camerounaises."
+    },
+    "collections": {
+      "title": "Robes de mariage, gala et anniversaire · Style by Severine",
+      "description": "Robes d’invitée de mariage, de mariée, de gala et d’anniversaire, faites sur mesure à Bamenda et livrées partout au Cameroun."
+    },
+    "lookbook": {
+      "title": "Lookbook : robes de soirée perlées · Style by Severine",
+      "description": "Seize looks tapis rouge signés Severine : robes sirène perlées, robes de soirée à sequins et pièces fortes pour chaque événement au Cameroun."
+    },
+    "enquire": {
+      "title": "Commande ta robe · Style by Severine",
+      "description": "Parle-nous de ton mariage, gala ou anniversaire et reçois une robe sur mesure Style by Severine, livrée à temps partout au Cameroun."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "collections": "Collections",
+    "lookbook": "Lookbook",
+    "contact": "Contact",
+    "instagram": "Instagram",
+    "menu": "Ouvrir le menu",
+    "primary": "Principale",
+    "secondary": "Secondaire",
+    "mobile": "Mobile",
+    "homeAria": "Style by Severine, accueil",
+    "language": "Langue",
+    "email": "E-mail"
+  },
+  "hero": {
+    "eyebrowBrand": "Style by Severine",
+    "eyebrowTag": "Robes tapis rouge, Cameroun",
+    "headline1": "Sois luxueuse",
+    "headline2": "et inoubliable.",
+    "sub": "Robes tapis rouge pour mariages, galas et anniversaires, faites sur mesure à Bamenda et livrées partout au Cameroun.",
+    "cta": "Je suis prête à faire parler de moi",
+    "teaser": "Des robes pour les femmes qui savent briller.",
+    "teaserSub": "tu en fais peut-être partie.",
+    "teaserCta": "Voir le lookbook",
+    "scroll": "Défiler",
+    "founderAlt": "Severine, fondatrice de Style by Severine, en costume bordeaux à fines rayures et lunettes œil-de-chat",
+    "wordTop": "INOUBLIABLE",
+    "wordTop2": "LUXUEUSE",
+    "wordLow": "TAPIS ROUGE",
+    "wordLow2": "CAMEROUN"
+  },
+  "work": {
+    "eyebrow": "Le grand soir",
+    "title": "Personne d’autre ne portera ta robe.",
+    "intro": "Tu sais, ces photos de robes que tu admires et que tu gardes dans ton téléphone ? Imagine que ta robe devienne la référence d’une autre femme.",
+    "scroll": "Défiler",
+    "continue": "Continuer",
+    "prev": "Look précédent",
+    "next": "Look suivant",
+    "items": {
+      "evening": {
+        "title": "Soirée",
+        "note": "Le gala se souviendra de toi"
+      },
+      "occasion": {
+        "title": "Tenue de cérémonie",
+        "note": "« Qui a fait cette robe ? » x10"
+      },
+      "milestones": {
+        "title": "Grandes étapes",
+        "note": "C’est ton jour. Assume-le."
+      },
+      "tailoring": {
+        "title": "Tailleur",
+        "note": "Un costume ennuyeux ? Connais pas."
+      },
+      "bar": {
+        "title": "Prestation de serment",
+        "note": "Ils ont appelé ton nom, et tu étais plus que prête"
+      }
+    },
+    "cta": "Commande ta robe, ma reine"
+  },
+  "homeAbout": {
+    "eyebrow": "À propos",
+    "title": "Voici Severine, ta créatrice de mode tapis rouge.",
+    "text": "Severine connaît la panique de la semaine avant l’événement, alors elle s’en charge pour toi. Chaque robe est finie pour paraître luxueuse sous tous les angles et livrée à temps (avec une communication irréprochable en cas de retard). Toi, tu passes juste la semaine à te réjouir, et elle s’occupe du reste.",
+    "cta": "Découvrir Severine",
+    "photoAlt": "Severine en costume bordeaux à fines rayures, créatrice de mode au Cameroun"
+  },
+  "plan": {
+    "eyebrow": "Notre façon de travailler",
+    "title": "Plutôt chic : seulement trois étapes.",
+    "s1": {
+      "title": "Dis-nous ce que tu veux",
+      "text": "La date, l’occasion, le type de robe et ce que tu veux ressentir en entrant. Raconte-nous tout : on adore les détails. On recueille toutes les informations dont on a besoin."
+    },
+    "s2": {
+      "title": "On crée ta robe",
+      "text": "Tout ce qui compte, comme les perles, la silhouette et les finitions, choisi pour toi et personne d’autre."
+    },
+    "s3": {
+      "title": "Elle arrive à temps, évidemment",
+      "text": "Joliment emballée et prête avant toi. Il ne reste plus que ton entrée."
+    }
+  },
+  "homeLookbook": {
+    "eyebrow": "Le Lookbook",
+    "title": "Vois les robes de près.",
+    "text": "Les perles, la coupe, les finitions. Imagine-toi dans chacune, parce que c’est à ça que ressemble l’inoubliable sur toi.",
+    "cta": "Montre-moi tout",
+    "alt1": "Ensemble dos nu à fines rayures marine",
+    "alt5": "Robe épaules dénudées à fleurs lilas",
+    "alt7": "Robe à sequins prune"
+  },
+  "aiNote": "Le mannequin est une IA. La robe, non. Chaque pièce est créée par Severine.",
+  "homeCollections": {
+    "eyebrow": "Collections",
+    "title": "Quel événement est le tien ?",
+    "text": "N’importe quel événement. Tous les événements ! Choisis-en un, et on s’assure qu’on parle encore de toi après.",
+    "cta": "Trouve ton événement"
+  },
+  "collections": {
+    "occasion": {
+      "title": "Soirée & Cérémonie",
+      "summary": "Mariages, galas, tapis rouges.",
+      "description": "Tu veux être celle dont on parle après ? On s’en occupe."
+    },
+    "tailoring": {
+      "title": "Tailleur",
+      "summary": "Pouvoir : 98 %, paillettes : 2 %",
+      "description": "Pour quand tu veux plus de pouvoir et moins de paillettes. Fines rayures, gilets et pantalons larges, coupés net et finis pour faire tourner les têtes."
+    },
+    "professional": {
+      "title": "Grands Jours",
+      "summary": "Prestation de serment, remises de prix, portraits.",
+      "description": "Le jour où ton nom est appelé. Sois à la hauteur de la femme qui l’a mérité, sur des photos que tu garderas pour toujours."
+    },
+    "milestones": {
+      "title": "Grandes Étapes",
+      "summary": "Anniversaires et remises de diplômes.",
+      "description": "L’étape que tu vas poster et encadrer. Sois la star du jour, parce que c’est le tien."
+    }
+  },
+  "photos": {
+    "p1": "Diplômée en toge orange",
+    "p2": "Tenue de cérémonie à détails de cauris",
+    "p3": "Costume à fines rayures et fedora",
+    "p4": "Costume trois pièces bordeaux à fines rayures",
+    "p5": "Robe de soirée rouge perlée",
+    "p6": "Tailleur noir avec rabat d’avocate, assise",
+    "p7": "Robe noire et toge avec perruque d’avocate",
+    "p8": "Portrait d’avocate en noir"
+  },
+  "social": {
+    "eyebrow": "Instagram & TikTok",
+    "text": "De vraies femmes lors de leurs grands soirs, avec les perles et les essayages en coulisses. Ta publication pourrait être la prochaine.",
+    "instagram": "Suivre sur Instagram",
+    "tiktok": "Suivre sur TikTok",
+    "gridAria": "Ouvrir stylebyseverine sur Instagram"
+  },
+  "enquiry": {
+    "eyebrow": "Ton événement approche",
+    "title": "Ne passe pas inaperçue, ma reine. Commande ta robe.",
+    "copy": "Donne-nous la date, l’occasion et le type de robe que tu veux. On te répond sous deux jours ouvrables, et ta robe arrive à temps : il ne te reste plus qu’à entrer et te laisser admirer.",
+    "cta": "Commande ta robe"
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Severine, créatrice et fondatrice.",
+    "photoAlt": "Severine en costume bordeaux à fines rayures et fedora",
+    "p1": "Severine a commencé à créer parce qu’elle aimait ce que la bonne robe fait à une femme : elle se tient plus droite, avec un sourire plus large, et entre dans une salle comme si elle lui appartenait. Faire de cet amour une marque a demandé des années d’apprentissage, beaucoup de sacrifices et énormément de travail.",
+    "p2": "Pour l’instant, chaque robe est dessinée par Severine, pour que deux femmes ne repartent jamais avec le même look. C’est tout l’intérêt. Ta robe doit te ressembler, pas ressembler à ce que n’importe quelle invitée aurait pu acheter.",
+    "p3": "La marque grandit encore, et Severine aussi. Ce qui n’a pas changé, c’est la raison pour laquelle elle a commencé : créer des robes qui te font remarquer.",
+    "tagline": "Style by Severine. La créativité tope là avec l’élégance.",
+    "howTitle": "Comment ta robe prend vie.",
+    "linkCollections": "Voir les collections",
+    "linkLookbook": "Explorer le lookbook"
+  },
+  "collectionsPage": {
+    "eyebrow": "Collections",
+    "title": "Quel événement est le tien ?",
+    "text": "Choisis ton occasion. Chaque robe est finie autour de toi, pour qu’elle soit la tienne et celle de personne d’autre.",
+    "cta": "Commander ce look"
+  },
+  "enquire": {
+    "eyebrow": "Ton événement approche",
+    "title": "Commande ta robe.",
+    "intro": "Parle-nous de ton événement et de ce que tu veux ressentir en entrant. On te répond sous deux jours ouvrables avec la suite.",
+    "thanksTitle": "Merci, {name}. Ton moment a commencé.",
+    "thanksFallback": "ma reine",
+    "thanksText": "On te répondra à {email} sous deux jours ouvrables.",
+    "back": "Retour à l’accueil",
+    "name": "Nom complet",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "optional": "(facultatif)",
+    "occasion": "Quelle est l’occasion ?",
+    "occasionPlaceholder": "Choisis ton occasion",
+    "date": "Date de l’événement",
+    "message": "Parle-nous de ton moment",
+    "messagePlaceholder": "Couleurs, inspiration, ce que tu veux ressentir…",
+    "submit": "Envoyer ma demande",
+    "sending": "Envoi…",
+    "or": "ou",
+    "whatsapp": "Envoyer via WhatsApp",
+    "error": "Désolée, ta demande n’est pas passée. Réessaie, ou envoie-la plutôt via WhatsApp.",
+    "wa": {
+      "greeting": "Bonjour Style by Severine ! J’aimerais commander ma robe. Voici mes informations :",
+      "occasion": "Occasion",
+      "moment": "Mon moment"
+    },
+    "services": {
+      "bridal": "Robe de mariée",
+      "bridesmaids": "Demoiselles d’honneur",
+      "guest": "Invitée de mariage",
+      "birthday": "Anniversaire",
+      "gala": "Gala ou remise de prix",
+      "night": "Grande soirée",
+      "other": "Autre chose"
+    }
+  },
+  "lookbook": {
+    "label": "Lookbook",
+    "labelMore": "La Collection",
+    "onStand": "Sur le mannequin",
+    "detail": "Détail",
+    "finish": "Finition",
+    "altWorn": "{title}, portée",
+    "altStand": "{title}, sur le mannequin",
+    "altBodice": "{title}, détail du bustier",
+    "altFinish": "{title}, détail de finition",
+    "prev": "Look précédent",
+    "next": "Look suivant",
+    "close": "Fermer",
+    "looks": {
+      "l9": {
+        "title": "Crimson Flame",
+        "desc": "Une robe sirène rouge travaillée en perles texturées, avec des épaules à plumes et une longue traîne. À porter : au gala où tu comptes être photographiée. Toute la nuit."
+      },
+      "l3": {
+        "title": "Emerald Court",
+        "desc": "Une colonne émeraude perlée aux épaules sculptées et aux touches dorées, finie avec une pochette noire. À porter : à la remise de prix. Entre comme si tu avais déjà gagné."
+      },
+      "l16": {
+        "title": "Starlit Navy",
+        "desc": "Une robe colonne marine travaillée en perles argentées, avec de grands éventails en organza sur une épaule et un ourlet à franges perlées. À porter : à la remise de prix, quand tu veux être la première qu’on photographie."
+      },
+      "l7": {
+        "title": "Plum Velvet",
+        "desc": "Une robe à sequins épaules dénudées, taille en velours, drapé sur la hanche et fente haute. À porter : à la grande soirée. Cette fente a été faite pour une entrée."
+      },
+      "l8": {
+        "title": "Riviera Blue",
+        "desc": "Une robe dos nu bleu céruléen au bustier cœur perlé, avec une jupe ample et fluide qui bouge à chaque pas. À porter : au gala. Elle bouge quand tu bouges, alors laisse-la faire."
+      },
+      "l13": {
+        "title": "Midnight Gold",
+        "desc": "Une robe colonne noire aux motifs dorés perlés, avec des épaules fleuries sculptées, une taille à franges dorées et un ourlet à pampilles. À porter : au mariage du soir, où la lumière te trouve à chaque mouvement."
+      },
+      "l11": {
+        "title": "Indigo Bloom",
+        "desc": "Une robe sirène imprimée indigo épaules dénudées, avec des panneaux perlés et une encolure plissée. À porter : à la réception de mariage, de la première danse à la dernière chanson."
+      },
+      "l14": {
+        "title": "Toghu Noir",
+        "desc": "Une colonne noire à une épaule, brodée de motifs inspirés du toghu en rouge, blanc et or, de l’encolure à l’ourlet. À porter : au mariage traditionnel, en véritable invitée d’honneur."
+      },
+      "l2": {
+        "title": "Golden Hour",
+        "desc": "Une silhouette sirène bustier en imprimé olive et or, froncée sur le corps, avec une écharpe qui tombe du cou. À porter : au mariage au coucher du soleil, où tu brilleras sur chaque photo."
+      },
+      "l6": {
+        "title": "Heritage",
+        "desc": "Une robe colonne noire aux motifs brodés, avec une ceinture tissée et des perles de corail rouge. La tradition, taillée pour aujourd’hui. À porter : à la cérémonie traditionnelle, pour honorer d’où tu viens."
+      },
+      "l10": {
+        "title": "Verdant Cascade",
+        "desc": "Une robe nuisette vert émeraude, avec des volants en cascade de l’encolure à l’ourlet et une fente jusqu’à la cuisse. À porter : à l’anniversaire qui compte. Le tien, idéalement."
+      },
+      "l15": {
+        "title": "Fuchsia Flutter",
+        "desc": "Une robe fuchsia superposée de volants en cascade, d’une encolure froncée à un ourlet mi-long tout en douceur. À porter : à la fête d’anniversaire. Rose, joueuse et impossible à manquer."
+      },
+      "l5": {
+        "title": "Lilac Garden",
+        "desc": "Une robe mi-longue épaules dénudées en jacquard floral lilas. Une jupe ample : le romantisme, avec de la structure. À porter : à un mariage de jour, en invitée dont tout le monde parle."
+      },
+      "l12": {
+        "title": "Royal Sash",
+        "desc": "Un deux-pièces imprimé bleu roi : un crop top à manches bouffantes avec encolure transparente et arabesques perlées, une ceinture de perles et une mini-jupe à écharpe drapée sur le côté. À porter : au brunch d’anniversaire où tu es la première photo de toutes les stories."
+      },
+      "l4": {
+        "title": "Coral Drift",
+        "desc": "Un haut dos nu à volants sur un pantalon large en mousseline corail. Légèreté et mouvement pour les soirées chaudes. À porter : à la fête de fiançailles, par une nuit chaude."
+      },
+      "l1": {
+        "title": "Midnight Pinstripe",
+        "desc": "Un haut péplum dos nu et une mini ajustée en fines rayures marine, fermés par une colonne de boutons en cristal. Le tailleur, version espiègle. À porter : au dîner d’anniversaire où tu veux être à la fois chic et douce."
+      }
+    }
+  }
+}

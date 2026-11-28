@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "home": {
+      "title": "Style by Severine · Red-Carpet Dresses in Cameroon",
+      "description": "Red-carpet dresses in Cameroon, designed in Bamenda and delivered nationwide. Made-to-measure beaded gowns for weddings, galas and birthdays."
+    },
+    "about": {
+      "title": "Meet Severine · Style by Severine",
+      "description": "Meet Severine, the Bamenda-based designer behind Style by Severine: made-to-measure, beaded event dresses for Cameroonian women."
+    },
+    "collections": {
+      "title": "Wedding, Gala & Birthday Dresses · Style by Severine",
+      "description": "Wedding guest, bridal, gala and birthday dresses, made to measure in Bamenda and delivered anywhere in Cameroon."
+    },
+    "lookbook": {
+      "title": "Lookbook: Beaded Evening Gowns · Style by Severine",
+      "description": "Sixteen red-carpet looks by Severine: beaded mermaid gowns, sequinned evening dresses and statement pieces for every event in Cameroon."
+    },
+    "enquire": {
+      "title": "Start Your Dress · Style by Severine",
+      "description": "Tell us about your wedding, gala or birthday and get a made-to-measure dress from Style by Severine, delivered on time anywhere in Cameroon."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "collections": "Collections",
+    "lookbook": "Lookbook",
+    "contact": "Contact",
+    "instagram": "Instagram",
+    "menu": "Toggle menu",
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "mobile": "Mobile",
+    "homeAria": "Style by Severine, home",
+    "language": "Language",
+    "email": "Email"
+  },
+  "hero": {
+    "eyebrowBrand": "Style by Severine",
+    "eyebrowTag": "Red-Carpet Dresses, Cameroon",
+    "headline1": "Look expensive",
+    "headline2": "and unforgettable.",
+    "sub": "Red-carpet dresses for weddings, galas and birthdays, made to measure in bamenda and delivered anywhere in Cameroon.",
+    "cta": "I'm ready to be talked about",
+    "teaser": "Dresses for women who know ball.",
+    "teaserSub": "you may be one of them.",
+    "teaserCta": "See the lookbook",
+    "scroll": "Scroll",
+    "founderAlt": "Severine, founder of Style by Severine, in a burgundy pinstripe suit and cat-eye sunglasses",
+    "wordTop": "UNFORGETTABLE",
+    "wordTop2": "EXPENSIVE",
+    "wordLow": "RED CARPET",
+    "wordLow2": "CAMEROON"
+  },
+  "work": {
+    "eyebrow": "On the night",
+    "title": "No one else will be wearing your dress.",
+    "intro": "You know how you have images of women's dresses you admire in your phone? Imagine your dress being a reference for another woman.",
+    "scroll": "Scroll",
+    "continue": "Continue",
+    "prev": "Previous look",
+    "next": "Next look",
+    "items": {
+      "evening": {
+        "title": "Evening",
+        "note": "The gala will remember you"
+      },
+      "occasion": {
+        "title": "Occasion wear",
+        "note": "'Who made that?' x10"
+      },
+      "milestones": {
+        "title": "Milestones",
+        "note": "It's your day. Act like it."
+      },
+      "tailoring": {
+        "title": "Tailoring",
+        "note": "wtf is a boring suit"
+      },
+      "bar": {
+        "title": "Call to the Bar",
+        "note": "They called your name, and you were so ready"
+      }
+    },
+    "cta": "Start your dress, queen"
+  },
+  "homeAbout": {
+    "eyebrow": "About",
+    "title": "Meet Severine, your red-carpet fashion designer.",
+    "text": "Severine knows the week-before-the-event panic, so she takes it off your hands. Every dress is finished to look expensive from every angle and delivered on time (excellent communication if any delay). You just spend the week getting excited and she handles the rest.",
+    "cta": "Meet Severine",
+    "photoAlt": "Severine in a burgundy pinstripe suit - Cameroon fashion designer"
+  },
+  "plan": {
+    "eyebrow": "How we work",
+    "title": "Kinda chic that it's only three steps",
+    "s1": {
+      "title": "Tell us what you want",
+      "text": "The date, the occasion, the dress type and how you want to feel when you walk in. Tell us everything: we love the details. We collect the info we need."
+    },
+    "s2": {
+      "title": "We create your dress",
+      "text": "Anything concerned such as beading, silhouette and finish, chosen for you and no one else."
+    },
+    "s3": {
+      "title": "It arrives on time, obviously",
+      "text": "Beautifully packaged and ready before you are. All that’s left is your entrance."
+    }
+  },
+  "homeLookbook": {
+    "eyebrow": "The Lookbook",
+    "title": "See the dresses up close.",
+    "text": "The beading, the cut, the finish. Picture yourself in each one, because this is what unforgettable looks like on you.",
+    "cta": "Show me everything",
+    "alt1": "Navy pinstripe halter set",
+    "alt5": "Lilac floral off-shoulder dress",
+    "alt7": "Plum sequinned gown"
+  },
+  "aiNote": "The model is AI. The dress is not. Every piece is made by Severine",
+  "homeCollections": {
+    "eyebrow": "Collections",
+    "title": "Which event is yours?",
+    "text": "Any event. Every event! Just pick one and we'll make sure they're still discussing you after the event.",
+    "cta": "Find your event"
+  },
+  "collections": {
+    "occasion": {
+      "title": "Occasion & Evening",
+      "summary": "Weddings, galas, red carpets.",
+      "description": "So you want to be the one they talk about after? We can do that."
+    },
+    "tailoring": {
+      "title": "Tailoring",
+      "summary": "Power 98%, Sparkles: 2%",
+      "description": "For when you want power and less sparkle. Pinstripes, waistcoats and wide legs, cut sharp and finished so heads still turn."
+    },
+    "professional": {
+      "title": "Big Days",
+      "summary": "Call to the Bar, award nights, portraits.",
+      "description": "The day your name gets called. Look every bit the woman who earned it, in photos you’ll keep forever."
+    },
+    "milestones": {
+      "title": "Milestones",
+      "summary": "Birthdays and graduations.",
+      "description": "The milestone you’ll post and frame. Be the star of the day, because it’s yours."
+    }
+  },
+  "photos": {
+    "p1": "Graduate in an orange gown",
+    "p2": "Statement occasion wear with cowrie detailing",
+    "p3": "Pinstripe suit with a fedora",
+    "p4": "Burgundy pinstripe three-piece suit",
+    "p5": "Red beaded evening gown",
+    "p6": "Black suit with legal bands, seated",
+    "p7": "Black dress and robe with barrister wig",
+    "p8": "Barrister portrait in black"
+  },
+  "social": {
+    "eyebrow": "Instagram & TikTok",
+    "text": "Real women on their big nights, plus the beading and fittings behind them. Your post could be next.",
+    "instagram": "Follow on Instagram",
+    "tiktok": "Follow on TikTok",
+    "gridAria": "Open stylebyseverine on Instagram"
+  },
+  "enquiry": {
+    "eyebrow": "Your event is coming",
+    "title": "Don’t blend in, queen. Start your dress.",
+    "copy": "Tell us your date, occasion, and the type of dress you want. We’ll reply within two working days, and your dress arrives on time, so all you have to do is walk in and let them look.",
+    "cta": "Start your dress"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Severine, designer and founder.",
+    "photoAlt": "Severine in a burgundy pinstripe suit and fedora",
+    "p1": "Severine started designing because she loved what the right dress does to a woman: the way she stands taller, with a wider smile and how she walks into a room like she owns it. Turning that love into a brand took years of learning, plenty of sacrifice and a lot of hard work.",
+    "p2": "For right now, every dress is designed by Severine and so no two women leave looking the same. That’s the whole point. Your dress should feel like yours, not like something everyone else at the party could have bought.",
+    "p3": "The brand is still growing, and so is she. What hasn’t changed is why she started: to make dresses that get you noticed.",
+    "tagline": "Style by Severine. Creativity high fives elegance.",
+    "howTitle": "How your dress comes to life.",
+    "linkCollections": "See the collections",
+    "linkLookbook": "Explore the lookbook"
+  },
+  "collectionsPage": {
+    "eyebrow": "Collections",
+    "title": "Which event is yours?",
+    "text": "Choose your occasion. Every dress is finished around you, so it’s yours and no one else’s.",
+    "cta": "Start this look"
+  },
+  "enquire": {
+    "eyebrow": "Your event is coming",
+    "title": "Start your dress.",
+    "intro": "Tell us about your event and how you want to feel when you walk in. We’ll reply within two working days with next steps.",
+    "thanksTitle": "Thank you, {name}. Your moment has started.",
+    "thanksFallback": "queen",
+    "thanksText": "We’ll reply to {email} within two working days.",
+    "back": "Back to home",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "optional": "(optional)",
+    "occasion": "What’s the occasion?",
+    "occasionPlaceholder": "Choose your occasion",
+    "date": "Event date",
+    "message": "Tell us about your moment",
+    "messagePlaceholder": "Colours, inspiration, how you want to feel…",
+    "submit": "Send my enquiry",
+    "sending": "Sending…",
+    "or": "or",
+    "whatsapp": "Send via WhatsApp",
+    "error": "Sorry, your enquiry didn’t go through. Please try again, or send it via WhatsApp instead.",
+    "wa": {
+      "greeting": "Hello Style by Severine! I’d like to start my dress. Here are my details:",
+      "occasion": "Occasion",
+      "moment": "About my moment"
+    },
+    "services": {
+      "bridal": "Bridal gown",
+      "bridesmaids": "Bridesmaids",
+      "guest": "Wedding guest",
+      "birthday": "Birthday",
+      "gala": "Gala or award night",
+      "night": "Big night out",
+      "other": "Something else"
+    }
+  },
+  "lookbook": {
+    "label": "Lookbook",
+    "labelMore": "The Collection",
+    "onStand": "On the stand",
+    "detail": "Detail",
+    "finish": "Finish",
+    "altWorn": "{title}, worn",
+    "altStand": "{title}, on the stand",
+    "altBodice": "{title}, bodice detail",
+    "altFinish": "{title}, finish detail",
+    "prev": "Previous look",
+    "next": "Next look",
+    "close": "Close",
+    "looks": {
+      "l9": {
+        "title": "Crimson Flame",
+        "desc": "A red mermaid gown worked in textured beading, with feathered shoulders and a sweeping train. Wear it to: the gala where you plan to be photographed. All night."
+      },
+      "l3": {
+        "title": "Emerald Court",
+        "desc": "A beaded emerald column with sculpted shoulders and gold accents, finished with a sleek black clutch. Wear it to: the award night. Walk in like you’ve already won."
+      },
+      "l16": {
+        "title": "Starlit Navy",
+        "desc": "A navy column gown worked in silver beading, with oversized organza fans on one shoulder and a beaded fringe hem. Wear it to: the award night, when you want to be the one they photograph first."
+      },
+      "l7": {
+        "title": "Plum Velvet",
+        "desc": "An off-shoulder sequinned gown with a velvet waist, a draped hip and a high slit. Wear it to: the big night out. That slit was made for an entrance."
+      },
+      "l8": {
+        "title": "Riviera Blue",
+        "desc": "A cerulean halter gown with a beaded sweetheart bodice and a full, fluid skirt that moves with every step. Wear it to: the gala. It moves when you move, so let it."
+      },
+      "l13": {
+        "title": "Midnight Gold",
+        "desc": "A black column gown with beaded gold motifs, sculpted flower shoulders, a fringed gold waist and a tasselled hem. Wear it to: the evening wedding, where the light finds you every time you move."
+      },
+      "l11": {
+        "title": "Indigo Bloom",
+        "desc": "An off-shoulder indigo print mermaid dress with beaded panelling and a pleated neckline. Wear it to: the wedding reception, from first dance to last song."
+      },
+      "l14": {
+        "title": "Toghu Noir",
+        "desc": "A one-shoulder black column with red, white and gold toghu-inspired embroidery running from neckline to hem. Wear it to: the traditional wedding, looking every bit the guest of honour."
+      },
+      "l2": {
+        "title": "Golden Hour",
+        "desc": "A strapless mermaid silhouette in olive-and-gold print, shirred through the body, with a scarf trailing from the neck. Wear it to: the sunset wedding, where you’ll glow in every photo."
+      },
+      "l6": {
+        "title": "Heritage",
+        "desc": "A black column dress with embroidered motifs, a woven sash and red coral beads. Tradition, tailored for now. Wear it to: the traditional ceremony, honouring where you come from."
+      },
+      "l10": {
+        "title": "Verdant Cascade",
+        "desc": "A jewel-green slip dress with ruffles cascading from neckline to hem and a thigh-high split. Wear it to: the milestone birthday. Yours, ideally."
+      },
+      "l15": {
+        "title": "Fuchsia Flutter",
+        "desc": "A fuchsia dress layered in cascading ruffles, from a frilled neckline to a soft midi hem. Wear it to: the birthday party. Pink, playful and impossible to miss."
+      },
+      "l5": {
+        "title": "Lilac Garden",
+        "desc": "An off-shoulder, tea-length dress in lilac floral jacquard. A full skirt: romance with structure. Wear it to: a day wedding, as the guest everyone asks about."
+      },
+      "l12": {
+        "title": "Royal Sash",
+        "desc": "A royal-blue print two-piece: a puff-sleeve crop top with a sheer neckline and beaded scrollwork, a pearl belt and a mini skirt with a draped side sash. Wear it to: the birthday brunch where you’re the first photo on everyone’s story."
+      },
+      "l4": {
+        "title": "Coral Drift",
+        "desc": "A tiered halter top over wide-leg trousers in soft coral chiffon. Ease and movement for warm evenings. Wear it to: the engagement party on a warm night."
+      },
+      "l1": {
+        "title": "Midnight Pinstripe",
+        "desc": "A halter peplum and fitted mini in navy pinstripe, closed with a column of crystal buttons. Tailoring, made playful. Wear it to: the birthday dinner where you want to look sharp and sweet at once."
+      }
+    }
+  }
+}
