@@ -1,7 +1,7 @@
 /**
  * Collections: groups of dresses, shared by the home teaser and the
  * /collections page. Text lives in i18n/locales/*.json under collections.<slug>;
- * photo alt text under photos.p<n>. Photos: /public/images/lookbook/web/<n>.jpg.
+ * photo alt text under photos.p<n>. Photos: /public/images/lookbook/web/<n>.webp.
  */
 export type Collection = { slug: string; photos: number[] }
 
@@ -12,4 +12,4 @@ export const COLLECTIONS: Collection[] = [
   { slug: 'milestones', photos: [1] },
 ]
 
-export const photoSrc = (n: number) => `/images/lookbook/web/${n}.jpg`
+export const photoSrc = (n: number) => `/images/lookbook/web/${n}.webp`

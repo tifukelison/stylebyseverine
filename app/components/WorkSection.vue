@@ -27,7 +27,7 @@
  *  fade + rise in as they scroll into view. Reduced motion: everything is
  *  simply shown.
  *
- * Photos: /public/images/lookbook/web (1.jpg … N.jpg), 1600px web copies of
+ * Photos: /public/images/lookbook/web (1.webp … N.webp), WebP web copies of
  * the originals in /public/images/lookbook.
  */
 const el = ref<HTMLElement | null>(null)
@@ -53,7 +53,7 @@ const work = computed(() =>
     ...w,
     title: t(`work.items.${key}.title`),
     note: t(`work.items.${key}.note`),
-    img: `${LOOKBOOK}/${photo}.jpg`,
+    img: `${LOOKBOOK}/${photo}.webp`,
   })),
 )
 const N = WORK.length

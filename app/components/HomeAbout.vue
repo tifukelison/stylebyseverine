@@ -14,7 +14,7 @@ const { t } = useI18n()
     <div class="h-about__inner">
       <figure class="h-about__photo reveal" style="--d: 0s">
         <img
-          src="/images/lookbook/web/4.jpg"
+          src="/images/lookbook/web/4.webp"
           :alt="t('homeAbout.photoAlt')"
           width="1280"
           height="1600"

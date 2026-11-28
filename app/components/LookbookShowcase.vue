@@ -47,10 +47,10 @@
  * All values are written straight to the DOM in a rAF (no Vue re-render
  * while scrolling, except the index counter).
  *
- * Content: /public/images/lookbooks/web — model_N.png (cut-out, featured)
- * pairs with mannequinN.jpg/.png (the piece on the stand, in the gallery).
+ * Content: /public/images/lookbooks/web — model_N.webp (cut-out, featured)
+ * pairs with mannequinN.webp (the piece on the stand, in the gallery).
  * The originals live in /public/images/lookbooks; every new photo needs a
- * web copy there too.
+ * WebP web copy there too.
  */
 
 type Thumb = { src: string; alt: string; label: string; zoom?: number; x?: number; y?: number }
@@ -63,20 +63,20 @@ type Look = {
 
 const DIR = '/images/lookbooks/web'
 const { t } = useI18n()
-type LookOpts = { hasModel?: boolean; mannequinExt?: 'jpg' | 'png' }
+type LookOpts = { hasModel?: boolean }
 
 /**
  * One look per mannequin; the model photo is featured when it exists.
- * Mannequin shots are JPGs on a studio backdrop, except cut-outs (PNG).
+ * All web copies are WebP (cut-outs keep their transparency).
  */
 function look(
   n: number,
   title: string,
   description: string,
-  { hasModel = true, mannequinExt = 'jpg' }: LookOpts = {},
+  { hasModel = true }: LookOpts = {},
 ): Look {
-  const model = `${DIR}/model_${n}.png`
-  const mannequin = `${DIR}/mannequin${n}.${mannequinExt}`
+  const model = `${DIR}/model_${n}.webp`
+  const mannequin = `${DIR}/mannequin${n}.webp`
   const featured = hasModel
     ? { src: model, alt: t('lookbook.altWorn', { title }), cutout: true }
     : { src: mannequin, alt: t('lookbook.altStand', { title }), cutout: false }
@@ -101,7 +101,7 @@ const ORDER: [number, LookOpts?][] = [
   [3],
   [16],
   [7],
-  [8, { mannequinExt: 'png' }],
+  [8],
   [13],
   [11],
   [14],

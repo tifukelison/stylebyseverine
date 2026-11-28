@@ -7,6 +7,17 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
 
+  // Favicons: the SS monogram (images/logo_black_white.png) on black.
+  app: {
+    head: {
+      link: [
+        { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
+        { rel: 'icon', type: 'image/png', href: '/icon-512.png', sizes: '512x512' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+      ],
+    },
+  },
+
   // Server-only secrets for the enquiry email (set via NUXT_MAIL_* env vars, see .env.example).
   runtimeConfig: {
     mailUser: '',

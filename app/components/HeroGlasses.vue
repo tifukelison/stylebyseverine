@@ -33,8 +33,8 @@
  *
  * ── Shared coordinate space ────────────────────────────────────────────────
  * Everything lives in the background's native pixel space (2688 × 1541):
- *  - bg_chair.jpg fills the scene (JPEG: no transparency needed, ~6× smaller than the PNG).
- *  - Close_up_founder.png (1784 × 1370) is scaled to the scene height,
+ *  - bg_chair.webp fills the scene (WebP copy of bg_chair.png, ~30× smaller).
+ *  - Close_up_founder.webp (1784 × 1370, transparent) is scaled to the scene height,
  *    centred horizontally and bottom-aligned.
  *  - glasses_video_object.svg (viewBox 346 × 107) is authored 1:1 in the
  *    founder image's pixel space; its top-left sits at (730, 397) there
@@ -937,7 +937,7 @@ onBeforeUnmount(() => {
       <div ref="scene" class="hero__scene" :style="sceneStyle">
         <img
           class="hero__bg"
-          src="/images/bg_chair.jpg"
+          src="/images/bg_chair.webp"
           fetchpriority="high"
           :width="SCENE_W"
           :height="SCENE_H"
@@ -967,7 +967,7 @@ onBeforeUnmount(() => {
           ref="founder"
           class="hero__founder"
           :style="founderStyle"
-          src="/images/Close_up_founder.png"
+          src="/images/Close_up_founder.webp"
           fetchpriority="high"
           :width="FOUNDER_W"
           :height="FOUNDER_H"

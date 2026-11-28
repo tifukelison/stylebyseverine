@@ -101,7 +101,7 @@ watch(hidden, (h) => { if (h) menuOpen.value = false })
         </div>
 
         <NuxtLinkLocale to="/" class="flex items-center justify-center" :aria-label="t('nav.homeAria')">
-          <img src="/images/logo_black_v2.png" alt="Style by Severine" class="h-10 w-auto sm:h-12" />
+          <img src="/images/logo_black_v2.webp" alt="Style by Severine" class="h-10 w-auto sm:h-12" />
         </NuxtLinkLocale>
 
         <!-- Right nav (desktop) -->
